@@ -1,0 +1,13 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Cadence generated files (don't upload huge simulation databases)
+*.log
+*.psf
+*.raw
+*.ahdlSimDB
+cds.lib.bak
+.cadence/
