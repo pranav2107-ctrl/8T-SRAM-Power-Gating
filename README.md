@@ -2,10 +2,7 @@
 
 An 8T SRAM cell with an NMOS **footer sleep transistor** in the ground path of the storage core, designed and simulated in **Cadence Virtuoso (Spectre)** using the **gpdk090 (90 nm)** library at VDD = 1 V, and compared against the basic 8T cell.
 
-> Course project: VLSI System Design (BECE303L), School of Electronics Engineering, Vellore Institute of Technology, Vellore.
-> Guide: Dr. Shelja, Assistant Professor, SENSE
-
-**Author:** Bapanapalle Pranav (24BVD0210)
+**Author:** Bapanapalle Pranav 
 
 ---
 
